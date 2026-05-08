@@ -1,0 +1,19 @@
+{
+  "name": "autoamtion-testing-with-playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "tests:chrome": "playwright test --config=playwright.config.ts --project=Chromium",
+    "tests:firefox": "playwright test --config=playwright.config.ts --project=Firefox",
+    "tests:webkit": "playwright test --config=playwright.config.ts --project=Webkit",
+    "tests:e2e": "playwright test --config=e2e.config.ts --project=Chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Automation software testing with Playwright",
+  "dependencies": {
+    "@playwright/test": "^1.57.0",
+    "prettier": "^3.7.4"
+  }
+}
